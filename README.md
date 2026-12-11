@@ -1,4 +1,4 @@
-#What's Fairies Dreams & Fantasy?
+# What's Fairies Dreams & Fantasy?
 ***Fairies Dreams and Fantasy*** is a place where you can read fictional content on our website, play gamebooks, and even run your own blog. However; we're currently setting up.
 # Who Do We Stand With?
 * People who care about [fairy](https://en.wikipedia.org/wiki/fairy) culture.
